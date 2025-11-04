@@ -1,0 +1,15 @@
+﻿*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+table
+{
+    height:600px;
+    background-image:url('Stoke/sneaker Asp.jpg');
+    background-position: center;
+    display:grid;
+    place-items:center;
+    text-align:center;
+}

@@ -1,0 +1,73 @@
+﻿*
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body
+{
+    height:600px;
+    background-image:url('Stoke/sneaker Asp.jpg');
+    background-position: center;
+    display:grid;
+    place-items:center;
+    text-align:center;
+}
+.box
+{
+    width:100%;
+    height:712.5px;
+    backdrop-filter:blur(5px);
+    background-color: Black;
+    opacity: 0.5;
+}
+.container
+{
+    width:300px;
+    border-radius:10px;
+    padding: 40px 30px;
+    margin-top: 100px;
+    margin-left: auto;
+    margin-right: auto;
+    border: 1px solid red;
+}
+
+.container .text
+{
+    font-size: 25px;
+    color: red;
+    font-weight: bold;
+    margin-bottom: 35px;
+}
+
+.container .content #Txtname,#Txtpass
+{
+    
+    height: 40px;
+    font-size: 25px;
+    color:White;
+    width:100%;
+    padding: 10px;
+    display: flex;
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 50px;
+    background-color: rgba(105,105,105,0);    
+}
+
+#submit
+{
+    margin: 25px 0 0 0;
+    height: 40px;
+    width: 50%;
+    font-size: 15px;
+    font-weight: 600;
+    border: 2px solid rgba(255,255,255,0.4);
+    color: rgb(238,226,226);
+    background-color: rgba(105,105,105,0);
+    margin-top: 30px;
+    outline: none;
+    cursor: pointer;
+    border-radius: 60px;
+}
